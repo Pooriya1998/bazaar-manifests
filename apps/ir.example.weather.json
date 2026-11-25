@@ -1,0 +1,6 @@
+{
+  "package": "ir.example.weather",
+  "title": "Weather Now",
+  "version_code": 118,
+  "min_sdk": 26
+}

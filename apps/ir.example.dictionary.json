@@ -1,0 +1,6 @@
+{
+  "package": "ir.example.dictionary",
+  "title": "Pocket Dictionary",
+  "version_code": 42,
+  "min_sdk": 23
+}

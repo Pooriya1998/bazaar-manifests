@@ -1,0 +1,6 @@
+{
+  "package": "ir.example.metro",
+  "title": "Tehran Metro Map",
+  "version_code": 7,
+  "min_sdk": 24
+}

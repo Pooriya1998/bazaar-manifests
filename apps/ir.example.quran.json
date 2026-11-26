@@ -1,5 +1,5 @@
 {
-  "package": "IR.Example.Quran",
+  "package": "ir.example.quran",
   "title": "Tehran Metro Map",
   "version_code": 7,
   "min_sdk": 24
